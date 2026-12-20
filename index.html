@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>ريلز التاريخ</title>
-<meta name="claude:search" content="مشغّل ريلز تعليمية بالعامية المصرية لمذكرة التاريخ: أجزاء قصيرة متحركة برسوم فلات ليلية وتعليق مكتوب وصوت يقرا، تتفرج عليها زي التيك توك وتذاكر. فيها قصة نشأة الدولة المصرية، أركان الدولة، الهكسوس، الفرس، الإسكندر، الرومان، والتحولات في العصور الوسطى.">
+<meta name="claude:search" content="مشغّل ريلز تعليمية بالعامية المصرية لمذكرة التاريخ، الوحدة الأولى بدروسها الأربعة: أجزاء قصيرة متحركة برسوم فلات ليلية وتعليق مكتوب وصوت يقرا، تتفرج عليها زي التيك توك وتذاكر. فيها قصة نشأة الدولة المصرية، أركان الدولة، الهكسوس، الفرس، الإسكندر، الرومان، والتحولات في العصور الوسطى.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&family=Reem+Kufi:wght@500;700&display=swap">
 <style>
 /* concept: a phone-shaped reel stage on a deep night page; flat dusk illustration, white outlined captions like the reference */
@@ -130,20 +130,113 @@ h1{font-family:var(--f-disp);font-weight:700;font-size:clamp(40px,12vw,58px);lin
 .stage.holding *{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.art *{animation:none!important}.chip{animation-duration:.01s;animation-delay:0s}}
 </style>
+<style id="glass">
+/* ===== Liquid glass · ليل مصر القديمة ===== */
+:root{--glass-hi:rgba(255,255,255,.34);--glass-bd:rgba(255,255,255,.2);--sand:#f3d9a4}
+html{background:#050816}
+body{background:transparent;min-height:100dvh}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(#060a1e 0%,#13174a 42%,#3a2a58 66%,#9a5a3c 86%,#e0a255 100%)}
+.bg svg{position:absolute;inset:0;width:100%;height:100%}
+.bg i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:orb 26s ease-in-out infinite alternate}
+.bg .o1{width:340px;height:340px;background:#3b5bff;top:-80px;inset-inline-start:-90px}
+.bg .o2{width:300px;height:300px;background:#ffb64d;bottom:8%;inset-inline-end:-100px;animation-delay:-9s}
+@keyframes orb{to{transform:translate(40px,60px) scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.bg i{animation:none}}
 
-<main class="home" id="home">
-  <header class="hero">
-    <div class="bgart" id="heroArt"></div>
-    <div class="tx">
-      <p class="eyebrow">مذكرة التاريخ · الدرس الأول والتاني ونص التالت</p>
-      <h1>ريلز التاريخ</h1>
-    </div>
-  </header>
+.hero,.prog,.lp,.ep,.go .btn.alt,.ib,.chip:not(.op),.hint,.end{
+  -webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}
+.hero,.prog,.lp{position:relative;border:1px solid var(--glass-bd);background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.05) 55%,rgba(255,255,255,.1));
+  box-shadow:inset 0 1.5px 0 var(--glass-hi),inset 0 -1px 0 rgba(255,255,255,.08),0 22px 50px rgba(2,4,20,.45)}
+.hero::before,.lp::before,.prog::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 60% at 20% -10%,rgba(255,255,255,.28),transparent 55%)}
+
+.home{max-width:640px;padding-top:max(14px,env(safe-area-inset-top,0px));padding-bottom:90px}
+.hero{height:290px;margin:0;border-radius:36px;background-color:rgba(10,19,48,.5)}
+.hero::after{border-radius:inherit;background:linear-gradient(to top,rgba(6,10,30,.9) 6%,rgba(6,10,30,.05) 62%)}
+.hero .tx{bottom:24px;inset-inline:24px}
+.eyebrow{color:var(--sand);font-size:13.5px}
+h1{text-shadow:0 4px 24px rgba(0,0,0,.5)}
+
+.prog{display:flex;align-items:center;gap:14px;margin:0;padding:14px 18px;border-radius:26px}
+.prog .pt{font-weight:900;font-size:15px;white-space:nowrap}
+.prog .pb{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden;box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
+.prog .pb i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#ffd45e,#ff9a4d);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+
+.go{margin:14px 0 0;gap:10px}
+.btn{border-radius:22px;min-height:52px;padding:12px 24px;background:linear-gradient(180deg,#ffe08a,#ff9d52);color:#331505;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.65),0 10px 26px rgba(255,150,70,.35);transition:transform .2s cubic-bezier(.3,1.5,.5,1)}
+.btn.alt{background:rgba(255,255,255,.12);color:var(--ink);border:1px solid var(--glass-bd);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.3)}
+.btn:active{transform:scale(.96)}
+
+.lp{margin-top:18px;padding:18px 14px 14px;border-radius:34px}
+.lh{display:flex;align-items:center;gap:12px;padding:0 6px 14px}
+.ln{flex:none;width:44px;height:44px;border-radius:15px;display:grid;place-items:center;font-family:var(--f-disp);font-weight:700;font-size:22px;color:#331505;background:linear-gradient(160deg,#ffe9a8,#f0a24a);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 6px 16px rgba(240,162,74,.35)}
+.lh .lt{flex:1;min-width:0}
+.lesson{margin:0;font-size:19px;line-height:1.3;color:var(--ink)}
+.lsub{margin:2px 0 0;font-size:13px;color:#cfd5f0}
+.lc{flex:none;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid var(--glass-bd);color:var(--sand)}
+.eps{gap:9px}
+.ep{position:relative;padding:10px 12px 10px 10px;border-radius:24px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04));box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 6px 18px rgba(2,4,20,.25);transition:transform .25s cubic-bezier(.3,1.4,.5,1),background .2s}
+.ep:hover{background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.07))}
+.ep:active{transform:scale(.975)}
+.thumb{width:60px;border-radius:15px;border:1.5px solid rgba(255,255,255,.3);box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.ep .k{color:var(--sand)}
+.ep .s{color:#c5cbe8}
+.ep .ck{width:30px;height:30px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08)}
+.ep.seen .ck{background:linear-gradient(160deg,#6ee7a0,#2fb36a);border-color:rgba(255,255,255,.5);color:#06240f;box-shadow:0 4px 12px rgba(47,179,106,.4)}
+
+/* player */
+.ib{width:42px;height:42px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 4px 14px rgba(0,0,0,.3)}
+.ib:active{transform:scale(.92)}
+.chip:not(.op){background:rgba(255,255,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 6px 18px rgba(0,0,0,.3)}
+.hint{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.end{background:rgba(6,9,28,.55)}
+.end .b{border-radius:22px}
+@media (max-width:420px){.hero{height:250px;border-radius:30px}.lp{padding:16px 10px 10px;border-radius:30px}}
+</style>
+<style id="acc">
+.lp{padding:12px}
+.lh{display:flex;align-items:center;gap:14px;width:100%;text-align:start;padding:4px 4px;border-radius:26px;cursor:pointer;transition:transform .2s cubic-bezier(.3,1.5,.5,1)}
+.lh:active{transform:scale(.98)}
+.lp.open .lh{padding-bottom:14px}
+.ln{width:56px;height:56px;border-radius:19px}
+.ln svg{width:28px;height:28px;fill:none;stroke:#331505;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lh .lt{display:flex;flex-direction:column;gap:1px}
+.lesson{display:block;font-family:var(--f-disp);font-weight:700;font-size:21px;line-height:1.25}
+.lsub{display:block;font-size:13px;color:#cfd5f0;margin:0}
+.lmeta{display:block;font-size:12.5px;color:var(--sand);font-weight:700;margin-top:2px}
+.chev{flex:none;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:.85;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.lp.open .chev{transform:rotate(180deg)}
+.lbody{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.lp.open .lbody{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.lbody>.eps{min-height:0;overflow:hidden;padding-bottom:2px}
+@media (prefers-reduced-motion:reduce){.lbody,.chev{transition:none}}
+</style>
+<style id="v2">
+.chev{transform:rotate(90deg)}
+.lp{margin-top:14px}
+.lhd{display:flex;align-items:center;gap:12px;padding:12px;margin-top:0}
+.lhd .lt{flex:1;min-width:0;display:flex;flex-direction:column}
+.back{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.4);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);transition:transform .2s cubic-bezier(.3,1.5,.5,1)}
+.back:active{transform:scale(.92)}
+.back svg{fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#lview .lp:not(.lhd){padding:12px}
+.lp .lh{padding:4px}
+</style>
+
+
+
+
+<div class="bg" aria-hidden="true"><svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice"><g fill="#fff"><circle cx="40" cy="70" r="1.4"/><circle cx="120" cy="40" r="1"/><circle cx="210" cy="95" r="1.3"/><circle cx="300" cy="55" r="1.1"/><circle cx="360" cy="130" r="1.5"/><circle cx="70" cy="190" r="1"/><circle cx="250" cy="200" r="1.2"/><circle cx="330" cy="260" r="1"/><circle cx="160" cy="150" r="1"/></g><circle cx="300" cy="150" r="34" fill="#ffe9b8" opacity=".92"/><circle cx="312" cy="143" r="30" fill="#2a2a62"/><path d="M-20 640 L110 470 L240 640Z" fill="#1a1230" opacity=".9"/><path d="M130 640 L290 420 L450 640Z" fill="#150f28"/><path d="M-20 650 L60 560 L140 650Z" fill="#241638"/><rect x="0" y="640" width="400" height="160" fill="#120c22"/><g stroke="#ffd98a" stroke-linecap="round" opacity=".55"><path d="M40 665h90M180 678h130M70 700h70M230 712h110M20 740h120M200 756h160" stroke-width="2"/></g><g fill="#0b0716"><path d="M30 800V690q-6-30 4-48 2 28 3 48z"/><path d="M356 800V705q4-34 12-52-1 30-4 52z"/><path d="M52 800V715q-2-24 6-40 0 24 0 40z"/></g></svg><i class="o1"></i><i class="o2"></i></div>
+<main class="home" id="home" dir="rtl">
+  <div id="hv">
+  <div class="prog" id="prog"><span class="pt" id="pt"></span><span class="pb"><i id="pf"></i></span></div>
   <div class="go">
     <button class="btn" id="goFirst"><span>ابدأ من الجزء ١</span></button>
     <button class="btn alt" id="goResume" hidden><span>كمّل من اللي وقفت عنده</span></button>
   </div>
   <div id="list"></div>
+  </div>
+  <div id="uview" hidden></div>
+  <div id="lview" hidden></div>
 </main>
 
 <div class="player" id="player" hidden>
@@ -327,7 +420,7 @@ var GY={desert:505,plateau:505,nile:505,village:512,city:512,map:505,palace:520,
 var SETS={};
 SETS.desert=function(T,o){return mesa(10,372,120,34,T.far)+mesa(230,372,100,26,T.far)+dunes(380,T.far,1.2)+dunes(412,T.mid,1)+ground(T,440)+rock(50,470,1.2)+rock(300,486,1,'#3b3b52')+(o.tr?tree(70,455,.8)+tree(300,450,.9):'')+(o.fort?fort(o.fort[0],o.fort[1],o.fort[2]||1,'#8a6f55','#5d4936'):'')};
 SETS.plateau=function(T,o){return mesa(0,380,150,60,T.far)+mesa(190,380,170,48,T.far)+dunes(404,T.mid,.8)+ground(T,430)+tree(60,460,1.1)+tree(150,448,.8)+tree(300,462,1.2)+tree(250,444,.7)};
-SETS.giza=function(T,o){return pyr(110,402,150,100,T.far,T.mid)+pyr(215,402,110,76,T.far,T.mid)+pyr(295,402,70,48,T.far,T.mid)+dunes(402,T.gr,.7)+ground(T,436)+palm(40,470,1.1)+palm(320,476,1.2)};
+SETS.giza=function(T,o){return pyr(110,402,150,100,T.far,T.mid)+pyr(215,402,110,76,T.far,T.mid)+pyr(295,402,70,48,T.far,T.mid)+dunes(402,T.gr,.7)+ground(T,436)+(o&&o.nopalm?'':palm(40,470,1.1)+palm(320,476,1.2))};
 SETS.nile=function(T,o){
   var s=dunes(352,T.far,.5)+'<rect y="352" width="360" height="46" fill="'+T.grass+'"/><path d="M0 352 H360 V362 H0Z" fill="rgba(0,0,0,.12)"/>';
   s+=palm(30,382,.5)+palm(70,384,.42)+palm(250,382,.48)+palm(320,384,.55)+house(180,382,.5,T.far,T.mid,T.lit);
@@ -510,7 +603,8 @@ var EPS=[];
 var S=function(set,t,cap,o){var r=o||{};r.set=set;r.t=t;r.cap=cap;return r};
 var L1={lesson:'الدرس الأول',lsub:'مصر بين الماضي والحاضر'};
 var L2={lesson:'الدرس التاني',lsub:'الدولة المصرية ومواجهة الاحتلال'};
-var L3={lesson:'الدرس التالت (النص الأول)',lsub:'التحولات الكبرى لمصر في العصر الوسيط: التحولات السياسية'};
+var L3={lesson:'الدرس التالت',lsub:'التحولات الكبرى لمصر في العصر الوسيط'};
+var L4={lesson:'الدرس الرابع',lsub:'تحولات سياسية في مصر خلال العصر الحديث'};
 
 /* ===== الجزء ١ ===== */
 EPS.push({lesson:L1.lesson,lsub:L1.lsub,title:'من الصحرا للنيل',sc:[
@@ -780,6 +874,124 @@ S('cairo','night',"ملخص التبعية: **الأمويون والعباسي�
 S('cairo','night',"**الأيوبيون** تبعية منقوصة (اسمية للعباسيين). **المماليك** استقلال تام. **العثمانيون** تبعية تامة.",{cp:['الأيوبيون: تبعية منقوصة','المماليك: استقلال تام','العثمانيون: تبعية تامة']})
 ]});
 
+/* ===== الدرس التالت: النص التاني ===== */
+EPS.push({lesson:L3.lesson,lsub:L3.lsub,title:'التحولات الاجتماعية: الهجرات واللغة',sc:[
+S('desert','dawn',"**الهجرات العربية** جت من **شبه الجزيرة العربية**.",{cs:[['arab',140,1.15],['arab',230,1.1,1]],cp:['من شبه الجزيرة العربية']}),
+S('village','day',"سكنوا في **الصعيد** و**الدلتا** و**الفسطاط**، واختلطوا بـ**الأهالي المحليين**.",{cs:[['arab',130,1.15],['farmer',230,1.1,1]],cp:['الصعيد','الدلتا','الفسطاط']}),
+S('village','day',"وده أدّى لانتشار **اللغة العربية** و**القيم العربية** و**العادات والتقاليد**.",{cs:[['arab',130,1.15],['farmer',230,1.1,1]],cp:['اللغة','القيم','عادات وتقاليد']}),
+S('city','day',"وأبناء القبائل دي انتشروا في الأقاليم واشتغلوا في **المؤسسات السياسية والعسكرية**.",{cs:[['arab',150,1.15],['soldier',240,1.1,1]]}),
+S('cairo','dusk',"**اللغة**: المصريين كانوا بيتكلموا لغات كتير: **لاتينية** و**يونانية** و**قبطية** و**مصرية قديمة**.",{cs:[['citizen',140,1.15],['scribe',240,1.1,1]],cp:['لاتينية ويونانية','قبطية','مصرية قديمة']}),
+S('palace','day',"فقامت الدولة الأموية على يد **عبد الملك بن مروان** بـ**تعريب الدواوين**: يعني **العربية** بقت لغة المعاملات والمؤسسات.",{cs:[['arab',180,1.25]],cp:['تعريب الدواوين']}),
+S('cairo','day',"وبقت العربية **اللغة الرسمية** للتعليم والثقافة، فازدهرت **المراكز العلمية**، واتربطت مصر بالأمة العربية الإسلامية، واتّرسخت **الهوية العربية الإسلامية**.",{cs:[['scribe',150,1.15],['citizen',240,1.1,1]],cp:['لغة رسمية','مراكز علمية','هوية عربية إسلامية']})
+]});
+
+EPS.push({lesson:L3.lesson,lsub:L3.lsub,title:'التحول الفكري: العلماء والأزهر',sc:[
+S('palace','dusk',"**التحول الفكري والثقافي**: العلماء ليهم **دور غير مباشر** من خلال شغلهم في **القضاء**، و**التعليم**، و**تنظيم شئون الدين**.",{cs:[['judge',150,1.15],['scribe',240,1.1,1]],cp:['القضاء','التعليم','تنظيم شئون الدين']}),
+S('cairo','dusk',"والدور ده بنى **قاعدة علمية** أدّت لظهور **مراكز علمية** في **الفسطاط** و**القاهرة**. فالعلماء هم **ركيزة المجتمع**.",{cs:[['scribe',160,1.2]]}),
+S('temple','day',"**المؤسسات العلمية**: ① **جامع عمرو بن العاص**، أول مدرسة في مصر الإسلامية، **نواة العلم والثقافة**، واقتصر على **العلوم الدينية**.",{cs:[['amr',180,1.25]],cp:['البنية الأولى للتعليم','العلوم الدينية']}),
+S('cairo','night',"② **الجامع الأزهر**: **منارة العلم** في الدولة الإسلامية، مكانش مدرسة عادية بل **عالمية**، ومقتصرش على العلوم الدينية بس.",{cs:[['scribe',160,1.2]],cp:['منارة العلم','مدرسة عالمية']})
+]});
+
+EPS.push({lesson:L3.lesson,lsub:L3.lsub,title:'حركة النقل والترجمة',sc:[
+S('cairo','day',"**حركة النقل والترجمة**: كنا متقدمين في **العلوم**: **الفقه** و**الفلسفة** و**الطب** و**التاريخ** و**العلوم الطبيعية**.",{cs:[['scribe',160,1.2]],cp:['فقه','فلسفة','طب','تاريخ']}),
+S('map','day',"واتترجمت علوم وحضارات قديمة: **فارسية** و**يونانية** و**هندية**، وبقى العلم بيتبادل بين **الطالب والمعلم**.",{mode:'plain',cp:['فارسية','يونانية','هندية']}),
+S('cairo','dusk',"وده أدّى إلى **ربط مصر بالحضارة الإسلامية**، و**تعزيز دور مصر في نشر العلم والمعرفة**.",{cs:[['scribe',150,1.15],['citizen',240,1.1,1]],cp:['ربط مصر بالحضارة الإسلامية','نشر العلم والمعرفة']}),
+S('cairo','night',"وظهر **المؤرخين**: **المقريزي** و**ابن إياس**، دوّنوا **التاريخ المصري** وحلّلوا الأحداث التاريخية والاجتماعية.",{cs:[['scribe',180,1.25]],cp:['المقريزي','ابن إياس']})
+]});
+
+EPS.push({lesson:L3.lesson,lsub:L3.lsub,title:'التحول العمراني: الفسطاط والعسكر والقطائع',sc:[
+S('cairo','dusk',"**التحول العمراني**: **الفسطاط** هي أول عاصمة لمصر الإسلامية، بناها **عمرو بن العاص** واتخذها **مركز للحكم والإدارة**.",{cs:[['amr',180,1.25]],cp:['أول عاصمة','عمرو بن العاص']}),
+S('map','dusk',"واتخذها عاصمة لأسباب: **عسكرية** (قريبة من المدينة المنورة لسهولة الإمدادات، وبعيدة عن ساحل المتوسط لحفظ الأمن)، و**سياسية** (مقر الحكم)، و**اقتصادية** (تنشيط التجارة مع شبه الجزيرة).",{mode:'plain',cp:['عسكرية','سياسية','اقتصادية']}),
+S('palace','day',"**مدينة العسكر**: أنشأها **صالح بن علي العباسي** في **العصر العباسي الأول**، مقر للحكم والإدارة، وتاني عاصمة إسلامية لمصر.",{cs:[['arab',180,1.25]],cp:['صالح بن علي','العصر العباسي الأول']}),
+S('palace','dawn',"**القطائع**: أول عاصمة للدولة المستقلة في عصر **الطولونيين**، أنشأها **أحمد بن طولون**، ومكانها حاليًا حتى **السيدة زينب**.",{cs:[['arab',180,1.25]],cp:['أحمد بن طولون','الدولة الطولونية']}),
+S('cairo','day',"ونتج عن إنشاء المدن: **تنظيم الحكم والإدارة** (سياسية)، و**امتزاج العرب بالسكان المحليين** (اجتماعية)، و**ظهور مدينة حضارية جديدة** هي مصر الإسلامية.",{cs:[['arab',140,1.15],['farmer',240,1.1,1]],cp:['سياسية','اجتماعية','حضارية']})
+]});
+
+EPS.push({lesson:L3.lesson,lsub:L3.lsub,title:'المدينة الإسلامية والقاهرة',sc:[
+S('city','day',"**شكل المدينة الإسلامية**: **مساجد** وسط المدينة عشان الوصول ليها يبقى سهل، و**أسواق وخانات** لتنشيط التجارة وجذب التجار من كل العالم.",{cs:[['citizen',140,1.15],['citizen2',240,1.1,1]],cp:['مساجد','أسواق وخانات']}),
+S('city','dusk',"و**مساكن الجند** لتوفير الأمن، و**مؤسسات ثقافية وعلمية** لنشر العلوم، و**أسوار وحصون** لحفظ أمن المدينة.",{cs:[['soldier',150,1.15],['scribe',240,1.1,1]],cp:['مساكن الجند','مؤسسات علمية','أسوار وحصون']}),
+S('cairo','dusk',"**القاهرة الفاطمية**: اتخذها **جوهر الصقلي** عاصمة للدولة الفاطمية ومقرًا للخلافة، وكان ليها دور مهم في صناعة القرار السياسي.",{cs:[['arab',180,1.25]],cp:['جوهر الصقلي','عاصمة الفاطميين']}),
+S('cairo','night',"**القاهرة المملوكية**: مع تطور النشاط العمراني بقت **نموذجًا للعمارة الإسلامية**، ومركز السلطة السياسية والثقافية والاقتصادية.",{cs:[['mamluk',180,1.25]],cp:['سياسية','ثقافية','اقتصادية']}),
+S('cairo','day',"ووفرة الأموال اجتذبت **العلماء والطلاب والتجار** من كل العالم، فحصل **استقرار حضاري** و**تفاعل اجتماعي**. وقال **المقريزي** إن القاهرة كانت مركز التقاء العلماء والطلاب والتجار.",{cs:[['scribe',140,1.15],['citizen',240,1.1,1]],cp:['استقرار حضاري','تفاعل اجتماعي']})
+]});
+
+EPS.push({lesson:L3.lesson,lsub:L3.lsub,title:'التحولات الاقتصادية',sc:[
+S('nile','day',"**التحولات الاقتصادية**: **الزراعة** هي عماد الاقتصاد، وأساس **الاستقرار السياسي والاقتصادي**.",{cs:[['farmer',150,1.2],['wheat',240,1.1,1]]}),
+S('village','day',"ليه؟ لأنها **توفر احتياجات الجيش والشعب**، و**الأمن الغذائي**، و**تمويل الدولة**، و**تنشيط الاقتصاد**. فهي **الركيزة الأولى** للاقتصاد.",{cs:[['farmer',150,1.15]],cp:['احتياجات الجيش والشعب','أمن غذائي','تمويل الدولة','تنشيط الاقتصاد']}),
+S('nile','dusk',"**الاهتمام بوسائل الري**: حفر **القنوات والترع**، واستخدام **السواقي**، وإنشاء **مقياس النيل** لتوزيع المياه بعدالة، وحفر **المصارف** للتخلص من المياه الزايدة.",{cs:[['farmer',150,1.15]],cp:['قنوات وترع','سواقي','مقياس النيل','مصارف']}),
+S('village','day',"وتنوع المحاصيل (**قمح** و**شعير** و**كتان**) حقق **الأمن الغذائي** ونشّط التجارة الداخلية والخارجية.",{cs:[['wheat',150,1.2],['farmer',240,1.1,1]],cp:['قمح','شعير','كتان']}),
+S('city','day',"**الصناعة**: ازدهرت الصناعات التقليدية والاستهلاكية: **السكر** من قصب السكر، و**الأقمشة** من الكتان، و**الأواني الزجاجية** من رمال الصحراء البيضاء. وده بيدل على تقدم المصريين في **الكيمياء**.",{cs:[['citizen',140,1.15],['citizen2',240,1.1,1]],cp:['سكر','أقمشة','أواني زجاجية']}),
+S('sea','day',"**التجارة**: موقع مصر **متوسط بين الشرق والغرب**: **ملتقى قارات** (آسيا وإفريقيا وأوروبا)، و**ملتقى بحرين** (الأحمر والمتوسط).",{pr:[['ship',100,470,1,0,'#e8d9c0','#3a2616']],cp:['ملتقى قارات','ملتقى بحرين']}),
+S('suez','day',"فأُنشئت **موانئ نهرية وبحرية**، ونشطت التجارة الداخلية والخارجية، وبقت **وفرة الأسواق** ميزة اقتصادية.",{cp:['موانئ نهرية وبحرية','وفرة الأسواق']}),
+S('giza','dusk',"ودور مصر إقليميًا ودوليًا: **دفاعي عسكري** (في العصرين الأيوبي والمملوكي)، و**سياسي وثقافي** (جامع عمرو والأزهر)، و**استراتيجي** (ملتقى البحرين). وبقت **بوابة الأمن والاستقرار** لشرق المتوسط وشمال إفريقيا.",{cp:['دفاعي عسكري','سياسي وثقافي','استراتيجي']})
+]});
+
+/* ===== الدرس الرابع ===== */
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'الحملة الفرنسية: صدمة وانتباه',sc:[
+S('war','dawn',"مصر عدّت بأحداث كبيرة في العصر الحديث، ليه؟ علشان كانت **بتدوّر على الاستقرار**.",{cs:[['citizen',150,1.15]]}),
+S('war','war',"لما **الفرنسيين** جُم مصر سنة **١٧٩٨م**، المصريين اكتشفوا إنهم **متأخرين** وجاهلين بحاجات حديثة عند الفرنسيين.",{cs:[['foreign',140,1.15],['citizen',240,1.1,1]],cp:['١٧٩٨م','الحملة الفرنسية']}),
+S('cairo','day',"زي **التنظيم العسكري**، و**الإدارة الحديثة**، و**العلوم والتقنيات الحديثة**.",{cs:[['citizen',160,1.2]],cp:['تنظيم عسكري','إدارة حديثة','علوم وتقنيات']}),
+S('cairo','dusk',"فالمصري بدأ يفكر: ليه **مش متقدمين** زي دول أوروبا؟ والحملة رغم إنها غزو واحتلال، كانت **مفيدة**: خلّت المصري عايز يبقى **متقدم وأحسن منهم**.",{cs:[['citizen',160,1.2]]}),
+S('chaos','war',"ولما الحملة خرجت سنة **١٨٠١م**، **المماليك والعثمانيين** اتصارعوا على حكم مصر، ومن الخارج كان فيه **صراع بين القوى الأوروبية** على السيطرة على الشرق.",{cs:[['mamluk',140,1.15],['ottoman',240,1.1,1]],cp:['١٨٠١م','مماليك × عثمانيين']})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'محمد علي: بناء دولة حديثة',sc:[
+S('palace','day',"وسط الأحداث دي نجح **محمد علي** إنه يحكم مصر سنة **١٨٠٥م**، لأن **العلماء والشعب** دعموه.",{cs:[['ali',180,1.25]],cp:['١٨٠٥م','دعم العلماء والشعب']}),
+S('cairo','day',"كان عايز مصر **حديثة ومتقدمة** زي أوروبا، بس على **الطراز الشرقي**. ورغم إنه كان **عثماني**، كان عايز مصر **دولة مستقلة قوية**، وبيغيّر فيها **واحدة واحدة**.",{cs:[['ali',180,1.25]]}),
+S('war','day',"اهتم بـ**الجيش** وخلّاه يتدرّب **بنظام جديد خالص**، وعمل **إدارة مركزية قوية**.",{cs:[['soldier',140,1.15],['soldier',240,1.1,1]],cp:['جيش بنظام جديد','إدارة مركزية']}),
+S('village','day',"واهتم بـ**الزراعة**، وخلّى الناس تزرع **محاصيل معينة** مهمة للدولة. وطوّر **الصناعة**: مدارس ومصانع أسلحة ونسيج، وفرض **حماية جمركية** تدعم منتجات البلد.",{cs:[['farmer',150,1.15],['wheat',240,1.1,1]],cp:['زراعة','صناعة','حماية جمركية']}),
+S('cairo','dusk',"وبعت **بعثات** برّه تتعلّم في أوروبا علشان ياخدوا **خبرة**. وكل ده حاجات حلوة لمصر وبتقرّبها من الحلم.",{cs:[['scribe',150,1.15],['citizen',240,1.1,1]],cp:['بعثات علمية']})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'بريطانيا توقف الحلم',sc:[
+S('powers','war',"هل هيسيبوا مصر توصل للهدف؟ طبعًا **لأ**! **بريطانيا** دخلت وهددت محمد علي والسلطان العثماني.",{cs:[['foreign',180,1.25]]}),
+S('powers','dusk',"سنة **١٨٣٨م**، معاهدة **بلطة ليمان**: بريطانيا قالت لمحمد علي **شيل كل ده**: افتح السوق المصري للمنتجات الأوروبية و**ألغي نظام الاحتكار**.",{cs:[['foreign',150,1.2],['ali',240,1.1,1]],cp:['معاهدة بلطة ليمان ١٨٣٨م','فتح السوق','إلغاء الاحتكار']}),
+S('city','dusk',"والاتفاق ده خلّى بريطانيا تكسب ومصر تخسر، لأننا اعتمدنا على **منتجات أوروبا**، و**الصناعة المحلية** بقت وحشة جدًا.",{cs:[['citizen',160,1.2]]}),
+S('war','war',"وبعد ما السلطان خسر في معركة **نزيب ١٨٣٩م**، اتفرضت **معاهدة لندن ١٨٤٠م**: مصر **متعملش أي توسعات**، و**يقلّ عدد الجيش** المصري.",{cs:[['ottoman',150,1.15],['ali',240,1.1,1]],cp:['نزيب ١٨٣٩م','معاهدة لندن ١٨٤٠م']}),
+S('palace','night',"وبكده **مشروع** تحويل مصر لدولة متقدمة مستقلة **وقف**، وفترة محمد علي **انتهت**، وجه بعده **عباس** و**سعيد** بس مش بقوة محمد علي.",{cs:[['ali',180,1.2]]})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'عهد إسماعيل: الخديوي والديون',sc:[
+S('palace','day',"لحد ما مسك **إسماعيل** الحكم. في عهده، السلطان العثماني أصدر **فرمان**: حكم مصر يبقى **متوارث لأكبر أبناء الحاكم**.",{cs:[['ottoman',180,1.25]],cp:['فرمان','وراثة الحكم']}),
+S('palace','day',"وده خلّى مصر عندها **استقلال إداري وسياسي** بنسبة كبيرة في **الشئون الداخلية**، وإسماعيل حصل على لقب **«خديوي»** سنة **١٨٦٧م**.",{cs:[['tawfiq',180,1.25]],cp:['استقلال إداري وسياسي','لقب خديوي ١٨٦٧م']}),
+S('suez','day',"لكن **التدخل الأجنبي** بدأ تدريجيًا، لأن الخديوي كان بياخد **قروض كتير جدًا** من أوروبا، وصرفها على **احتفالات قناة السويس سنة ١٨٦٩م** ومشروعات حديثة.",{cp:['قروض من أوروبا','قناة السويس ١٨٦٩م']}),
+S('powers','dusk',"في **النص التاني من القرن ١٩**، الديون بقت كتيرة بسبب **المشاريع والإنفاق الحكومي**. وبريطانيا والدول الأوروبية اتخذوا الديون **حجة لاحتلال مصر**، خصوصًا بريطانيا.",{cs:[['foreign',180,1.25]]}),
+S('puppet','dusk',"وعملوا **صندوق الدين**، و**مراقبة ثنائية**، و**وزارات مختلطة** بين دول أوروبا ومصر، وتدخّل **صريح** في شئون مصر الداخلية بحجة معرفة سبب الإنفاق.",{cp:['صندوق الدين','مراقبة ثنائية','وزارات مختلطة']})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'الاقتصاد تحت النفوذ البريطاني',sc:[
+S('city','day',"مصر كان اقتصادها **اكتفاء ذاتي**، وبعدين بقى **اقتصاد تصديري** مرتبط بالسوق العالمي. والتحول ده ليه جانب **كويس** وجانب **وحش**.",{cs:[['citizen',140,1.15],['citizen2',240,1.1,1]],cp:['اكتفاء ذاتي','اقتصاد تصديري']}),
+S('city','dusk',"الكويس: فرصة **للنمو الاقتصادي**. والوحش: **غرقنا في ديون** وتدخل أجنبي.",{cs:[['citizen',160,1.2]],cp:['نمو اقتصادي','ديون وتدخل أجنبي']}),
+S('powers','dusk',"الاقتصاد بقى بيعتمد على **تصدير المواد الخام**، وأي دولة بتصدّر مواد خام بس اقتصادها **ضعيف**. وبريطانيا سيطرت على **البنوك والخدمات الكبرى**، وبقى **الاحتلال هو المتحكم في الاقتصاد**.",{cs:[['foreign',180,1.25]],cp:['مواد خام','البنوك','الخدمات الكبرى']}),
+S('village','day',"وبريطانيا كانت مهتمة بـ**زراعة القطن**، وكان اسمه وقتها **الذهب الأبيض**.",{cs:[['farmer',150,1.2],['wheat',240,1.1,1]],cp:['القطن = الذهب الأبيض']}),
+S('palace','dusk',"وكانت بتدّي **الأمر** لـ**كبار أصحاب الأراضي** (الطبقة الأولى)، وهم طبعًا **بينفذوا**: بريطانيا ← الأمر ← كبار الملاك ← موافقة.",{cs:[['foreign',140,1.15],['citizen',240,1.1,1]],cp:['بريطانيا','الأمر','كبار الملاك','موافقة']})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'المجتمع المصري: الطبقات والفلاح',sc:[
+S('city','day',"المصريين اتقسموا لـ**٤ طبقات**. **الأولى**: الأغنياء والمسؤولين: الحكام ورجال الحاشية والمستثمرين وملاك الأراضي الزراعية.",{cs:[['citizen',150,1.2]],cp:['الطبقة الأولى','الأغنياء والحكام']}),
+S('city','day',"**التانية**: كبار التجار وأصحاب المصانع والمحامين والدكاترة والصحفيين والمثقفين.",{cs:[['scribe',150,1.2]],cp:['الطبقة التانية']}),
+S('city','dusk',"**التالتة**: الحرفيين وصغار التجار وصغار ملاك الأراضي. و**الرابعة** هي الأقل: **الفلاحين والعمال** وأغلب الشعب المصري الفقير.",{cs:[['citizen',140,1.15],['farmer',240,1.1,1]],cp:['الطبقة التالتة','الطبقة الرابعة']}),
+S('village','dusk',"ومكانش فيه **تنوّع في الزراعة**، وصاحب الأرض كان **بيعامل الفلاح وحش**، والفلاح بياخد فلوس قليلة على وقت كبير جدًا، فزهق وهرب لـ**المدن وأطراف الدولة**.",{cs:[['farmer',160,1.2]]}),
+S('cairo','night',"ومن هنا ظهرت **العشوائيات** على أطراف الدولة، وبدأت مدن زي **القاهرة والإسكندرية** وقناة السويس تتغير، وظهرت **وظائف جديدة** واختفت وظائف قديمة بسبب الهجرات دي.",{cs:[['citizen',140,1.15],['citizen2',240,1.1,1]],cp:['عشوائيات','وظائف جديدة']})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'نهضة الأفكار',sc:[
+S('cairo','day',"هل الشعب هيسكت؟ أكيد **لأ**! **المرأة المصرية** اتغيرت في القرن ١٩ على إيد **رفاعة الطهطاوي** و**قاسم أمين**، اللي قالوا لازم المرأة تتعلّم.",{cs:[['scribe',150,1.2],['citizen',240,1.1,1]],cp:['رفاعة الطهطاوي','قاسم أمين']}),
+S('cairo','dusk',"وظهرت **عائشة التيمورية**، وعملت كتاب دافعت فيه عن **المرأة وحقوقها**. لكن التغيرات دي كانت في **المدن وبين المتعلمين**، أما الريف فلسه زي ما هو.",{cs:[['citizen',160,1.2]],cp:['عائشة التيمورية']}),
+S('cairo','night',"وظهرت **٣ أفكار** مهمة: **الإصلاح الديني**، و**الليبرالي**، و**الحركة الوطنية المصرية**.",{cs:[['scribe',160,1.2]],cp:['إصلاح ديني','ليبرالي','حركة وطنية']}),
+S('temple','day',"**الإصلاح الديني**: **جمال الدين الأفغاني** وتلميذه **محمد عبده**: لازم المصري يبعد عن **الخرافات والشعوذة**، ونستفيد من **علوم الغرب** من غير ما نفقد **هويتنا الدينية** وعاداتنا، ونقاوم الاحتلال.",{cs:[['scribe',150,1.2],['citizen',240,1.1,1]],cp:['الأفغاني','محمد عبده']}),
+S('city','day',"**الليبرالي**: **أحمد لطفي السيد** و**رفاعة الطهطاوي**: لازم تبقى فيه **حرية فردية**، و**دستور**، و**حياة نيابية** زي دول أوروبا، ونقاوم الاحتلال.",{cs:[['scribe',150,1.2],['citizen',240,1.1,1]],cp:['لطفي السيد','دستور','حياة نيابية']}),
+S('war','dusk',"**الحركة الوطنية**: **مصطفى كامل** و**محمد فريد** قالوا لازم **نحارب ونقاوم الاحتلال**، ويبقى عندنا **استقلال** ونبني دولة قوية.",{cs:[['citizen',140,1.2],['soldier',240,1.1,1]],cp:['مصطفى كامل','محمد فريد']})
+]});
+
+EPS.push({lesson:L4.lesson,lsub:L4.lsub,title:'ليه بريطانيا عايزة مصر؟',sc:[
+S('map','day',"مصر كانت ممكن تبقى **إمبراطورية واسعة** وتضم دول كتير، لكن **دول أوروبا** قالت لأ وخلّتها متعملش أي توسعات (**معاهدة لندن ١٨٤٠م**).",{mode:'plain',cp:['إمبراطورية واسعة','معاهدة لندن ١٨٤٠م']}),
+S('suez','day',"ومصر كانت مهمة لبريطانيا لأنها **أهم مستعمرة** عندها: منها **طريق للوصول للهند**، وبتتحكم في **قناة السويس**.",{cp:['طريق الهند','قناة السويس']}),
+S('powers','night',"وبريطانيا كانت شايفة إن اللي معاه مصر معاه **مفتاح الإمبراطورية**.",{cs:[['foreign',180,1.3]],cp:['مفتاح الإمبراطورية']})
+]});
+
+
+
 (function(){
 'use strict';
 var $=function(i){return document.getElementById(i)};
@@ -802,19 +1014,62 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matc
 /* ---------- home ---------- */
 function watched(){try{return JSON.parse(store.get('rh_seen')||'[]')}catch(e){return []}}
 function markSeen(n){var w=watched();if(w.indexOf(n)<0){w.push(n);store.set('rh_seen',JSON.stringify(w))}}
+var LICO={4:'<svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V10M19 20V10M9 20V10M15 20V10M3 10l9-6 9 6z"/></svg>',1:'<svg viewBox="0 0 24 24"><path d="M3 19L12 5l9 14z"/><path d="M2 22c3-2 6 2 10 0s7 2 10 0"/></svg>',2:'<svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M12 8v8M9 11h6"/></svg>',3:'<svg viewBox="0 0 24 24"><path d="M15 4a8 8 0 1 0 5 12A7 7 0 0 1 15 4z"/><path d="M5 21v-4M3 17h4"/></svg>'};
+var CURU=0,CURL=0;
+var UNITS=[{name:'الوحدة الأولى',sub:'من الدرس الأول للدرس الرابع',ls:[1,2,3,4]}];
+var UICO='<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 8h6M9 12h4"/></svg>';
+function lessonsInfo(){var L=[],pl='';EPS.forEach(function(e,k){if(e.lesson!==pl){pl=e.lesson;L.push({name:e.lesson,sub:e.lsub,ks:[]})}L[L.length-1].ks.push(k)});return L}
+function epRow(e,k,seen){
+  var mins=Math.max(1,Math.round(e.sc.reduce(function(a,s){return a+est(s.cap)},0)/60000));
+  return '<li><button class="ep'+(seen.indexOf(k)>-1?' seen':'')+'" data-k="'+k+'"><span class="thumb">'+draw(e.sc[0])+'</span><span class="m"><span class="k">الجزء '+AR(k+1)+'</span><h3 class="t">'+e.title+'</h3><span class="s">'+AR(e.sc.length)+' مشهد · حوالي '+AR(mins)+' دقيقة</span></span><span class="ck" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></button></li>';
+}
+function gotOf(l,seen){return l.ks.filter(function(k){return seen.indexOf(k)>-1}).length}
+var CHEV='<svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+function card(attr,ico,name,sub,meta,cnt){return '<section class="lp"><button class="lh" '+attr+'><span class="ln">'+ico+'</span><span class="lt"><span class="lesson">'+name+'</span><span class="lsub">'+sub+'</span><span class="lmeta">'+meta+'</span></span><span class="lc">'+cnt+'</span>'+CHEV+'</button></section>'}
+function backBar(ico,name,sub,cnt){return '<div class="lp lhd"><button class="back" id="back" aria-label="رجوع"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button><span class="ln">'+ico+'</span><span class="lt"><span class="lesson">'+name+'</span><span class="lsub">'+sub+'</span></span><span class="lc">'+cnt+'</span></div>'}
+function unitKs(u){var L=lessonsInfo(),ks=[];UNITS[u-1].ls.forEach(function(n){if(L[n-1])ks=ks.concat(L[n-1].ks)});return ks}
 function renderHome(){
-  $('heroArt').innerHTML=draw({set:'giza',t:'night',noc:0}).replace('viewBox="0 0 360 640"','viewBox="0 270 360 170"');
-  var seen=watched(),html='',lastL='';
-  EPS.forEach(function(e,k){
-    if(e.lesson!==lastL){if(lastL)html+='</ul>';lastL=e.lesson;html+='<h2 class="lesson">'+e.lesson+'</h2><p class="lsub">'+e.lsub+'</p><ul class="eps">'}
-    var mins=Math.max(1,Math.round(e.sc.reduce(function(a,s){return a+est(s.cap)},0)/60000));
-    html+='<li><button class="ep'+(seen.indexOf(k)>-1?' seen':'')+'" data-k="'+k+'"><span class="thumb">'+draw(e.sc[0])+'</span><span class="m"><span class="k">الجزء '+AR(k+1)+'</span><h3 class="t">'+e.title+'</h3><span class="s">'+AR(e.sc.length)+' مشهد · حوالي '+AR(mins)+' دقيقة</span></span><span class="ck" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></button></li>';
-  });
-  html+='</ul>';$('list').innerHTML=html;
+  var seen=watched(),html='';
+  UNITS.forEach(function(u,i){var ks=unitKs(i+1),g=ks.filter(function(k){return seen.indexOf(k)>-1}).length;
+    html+=card('data-u="'+(i+1)+'"',UICO,u.name,u.sub,AR(u.ls.length)+' دروس · '+AR(ks.length)+' جزء',AR(g)+'/'+AR(ks.length))});
+  $('list').innerHTML=html;
+  var n=seen.filter(function(x){return x>=0&&x<EPS.length}).length;
+  $('pt').textContent='شفت '+AR(n)+' من '+AR(EPS.length)+' جزء';
+  setTimeout(function(){$('pf').style.width=Math.round(n/EPS.length*100)+'%'},60);
   var last=store.get('rh_last');
   if(last!==null&&last!==''&&EPS[+last]){$('goResume').hidden=false;$('goResume').querySelector('span').textContent='كمّل الجزء '+AR(+last+1)}
+  if(CURL)renderLesson(CURU,CURL);else if(CURU)renderUnit(CURU);
 }
-$('list').addEventListener('click',function(e){var b=e.target.closest('.ep');if(b)openEp(+b.dataset.k)});
+function renderUnit(u){
+  var seen=watched(),L=lessonsInfo(),U=UNITS[u-1],ks=unitKs(u),g=ks.filter(function(k){return seen.indexOf(k)>-1}).length,html=backBar(UICO,U.name,U.sub,AR(g)+'/'+AR(ks.length));
+  U.ls.forEach(function(n){var l=L[n-1];if(l)html+=card('data-u="'+u+'" data-l="'+n+'"',LICO[n]||AR(n),l.name,l.sub,AR(l.ks.length)+' أجزاء',AR(gotOf(l,seen))+'/'+AR(l.ks.length))});
+  $('uview').innerHTML=html;
+}
+function renderLesson(u,n){
+  var L=lessonsInfo()[n-1];if(!L)return;
+  var seen=watched(),li='';
+  L.ks.forEach(function(k){li+=epRow(EPS[k],k,seen)});
+  $('lview').innerHTML=backBar(LICO[n]||AR(n),L.name,L.sub,AR(gotOf(L,seen))+'/'+AR(L.ks.length))+'<section class="lp"><ul class="eps">'+li+'</ul></section>';
+}
+function route(){
+  var m=/^#u(\d+)l(\d+)$/.exec(location.hash),m2=/^#u(\d+)$/.exec(location.hash);
+  CURU=0;CURL=0;
+  if(m&&UNITS[+m[1]-1]&&lessonsInfo()[+m[2]-1]){CURU=+m[1];CURL=+m[2];renderLesson(CURU,CURL)}
+  else if(m2&&UNITS[+m2[1]-1]){CURU=+m2[1];renderUnit(CURU)}
+  $('hv').hidden=!!CURU;$('uview').hidden=!(CURU&&!CURL);$('lview').hidden=!CURL;
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+function goBack(){location.hash=CURL?'u'+CURU:''}
+$('list').addEventListener('click',function(e){var h=e.target.closest('.lh');if(h)location.hash='u'+h.dataset.u});
+$('uview').addEventListener('click',function(e){
+  if(e.target.closest('#back')){goBack();return}
+  var h=e.target.closest('.lh');if(h)location.hash='u'+h.dataset.u+'l'+h.dataset.l;
+});
+$('lview').addEventListener('click',function(e){
+  if(e.target.closest('#back')){goBack();return}
+  var b=e.target.closest('.ep');if(b)openEp(+b.dataset.k);
+});
 $('goFirst').onclick=function(){openEp(0)};
 $('goResume').onclick=function(){openEp(+store.get('rh_last'))};
 
@@ -1010,7 +1265,7 @@ if(document.readyState==='complete')setTimeout(preStart,300);
 else window.addEventListener('load',function(){setTimeout(preStart,300)});
 
 window.__reels={draw:draw,EPS:EPS,open:openEp};
-renderHome();
+renderHome();route();
 })();
 
 </script>
