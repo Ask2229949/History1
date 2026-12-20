@@ -911,7 +911,7 @@ function finish(){
 }
 function openEp(k){
   if(k<0||k>=EPS.length)return closeP();
-  stopAll();st.ep=k;st.sig='';st.paused=false;$('end').hidden=true;
+  stopAll();st.ep=k;st.sig='';st.paused=false;$('end').hidden=true;if(PRE.q.length)prePrioritize(k);
   $('player').hidden=false;document.body.style.overflow='hidden';
   $('epn').textContent='الجزء '+AR(k+1);$('ept').textContent=EPS[k].title;
   layers.forEach(function(l){l.classList.remove('on');l.innerHTML=''});
@@ -956,6 +956,58 @@ document.addEventListener('keydown',function(e){
   else if(e.key===' '){e.preventDefault();if(st.paused){st.paused=false;if(st.cur)play(st.cur.text,st.cur.after)}else{st.paused=true;clearTimeout(st.timer);cancelSpeech()}}
 });
 document.addEventListener('visibilitychange',function(){if(document.hidden&&!$('player').hidden){st.paused=true;clearTimeout(st.timer);cancelSpeech()}else if(!document.hidden&&st.paused&&!$('player').hidden&&!g){st.paused=false;if(st.cur&&$('end').hidden)play(st.cur.text,st.cur.after)}});
+
+/* ===== تحميل كل الأصوات مسبقاً في الكاش ===== */
+var PRE={q:[],busy:0,done:0,total:0,started:false};
+function preKeys(){
+  var out=[];
+  EPS.forEach(function(e,ei){
+    var p='e'+String(ei+1).padStart(2,'0');
+    out.push({ep:ei,k:p+'_intro'});
+    e.sc.forEach(function(_,i){out.push({ep:ei,k:p+'_s'+String(i+1).padStart(2,'0')})});
+  });
+  return out;
+}
+function preBlob(url){
+  var useCache=('caches' in window);
+  var open=useCache?caches.open('reels-audio-v1').catch(function(){return null}):Promise.resolve(null);
+  return open.then(function(c){
+    var hit=c?c.match(url).catch(function(){return null}):Promise.resolve(null);
+    return hit.then(function(r){
+      if(r)return r.blob();
+      return fetch(url).then(function(res){
+        if(!res.ok)throw new Error(res.status);
+        if(c)try{c.put(url,res.clone())}catch(e){}
+        return res.blob();
+      });
+    });
+  });
+}
+function preLoadOne(item,tries){
+  var url=AUDIO_BASE+item.k+'.mp3';
+  return preBlob(url).then(function(b){
+    AUDIO[item.k]=URL.createObjectURL(b);
+  }).catch(function(){
+    if(tries<1)return preLoadOne(item,tries+1);
+  });
+}
+function prePump(){
+  while(PRE.busy<4&&PRE.q.length){
+    var it=PRE.q.shift();PRE.busy++;
+    preLoadOne(it,0).then(function(){PRE.busy--;PRE.done++;prePump()});
+  }
+}
+function prePrioritize(ep){
+  var a=[],b=[];PRE.q.forEach(function(it){(it.ep===ep?a:b).push(it)});
+  PRE.q=a.concat(b);
+}
+function preStart(){
+  if(PRE.started)return;PRE.started=true;
+  try{if(navigator.connection&&navigator.connection.saveData)return}catch(e){}
+  var all=preKeys();PRE.total=all.length;PRE.q=all;prePump();
+}
+if(document.readyState==='complete')setTimeout(preStart,300);
+else window.addEventListener('load',function(){setTimeout(preStart,300)});
 
 window.__reels={draw:draw,EPS:EPS,open:openEp};
 renderHome();
